@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Productos</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a href="PANEL_ADMINISTRATIVO.html">Categorías</a></li>
+                <li><a class="activo" href="productos.html">Productos</a></li>
+                <li><a href="tallas.html">Tallas</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a href="gastos.html">Gastos</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="graficos.html">Gráficos</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+    <main>
+        <div class="encabezado">
+            <div>
+                <p>Catálogo digital</p>
+                <h1>Productos</h1>
+            </div>
+            <button>+ Nuevo Producto</button>
+        </div>
+
+        <div class="contenido">
+            <section class="listado">
+                <label for="Buscar">Buscar Producto</label>
+                <input type="text" id="Buscar" placeholder="Busca un producto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Precio</th>
+                            <th>Cantidad</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Uniforme de diario escolar</td>
+                            <td>$85.000</td>
+                            <td>12</td>
+                            <td><span class="estado activa">Activo</span></td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Inactivar</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Sudadera línea SENA</td>
+                            <td>$75.000</td>
+                            <td>8</td>
+                            <td><span class="estado activa">Activo</span></td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Inactivar</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Sudadera deportiva escolar</td>
+                            <td>$70.000</td>
+                            <td>0</td>
+                            <td><span class="estado inactiva">Inactivo</span></td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Activar</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="nota">El precio es fijo y se registra en pesos.</p>
+            </section>
+
+            <section class="formulario">
+                <h2>Nuevo producto</h2>
+                <form>
+                    <label for="Nombre">Nombre *</label>
+                    <input type="text" id="Nombre" placeholder="Ej: Uniforme de diario escolar" maxlength="100" required>
+
+                    <label for="Descripcion">Descripción</label>
+                    <input type="text" id="Descripcion" placeholder="Tela, color, institución" maxlength="255">
+
+                    <label for="Precio">Precio (pesos) *</label>
+                    <input type="number" id="Precio" placeholder="Ej: 85000" min="0" required>
+
+                    <label for="Cantidad">Cantidad *</label>
+                    <input type="number" id="Cantidad" value="0" min="0" required>
+
+                    <label for="Imagen">Imagen (ruta o URL)</label>
+                    <input type="text" id="Imagen" placeholder="Ej: img/uniforme-diario.jpg" maxlength="255">
+
+                    <p>Categorías *</p>
+                    <input type="checkbox" id="cat-escolares" name="categorias" value="1">
+                    <label for="cat-escolares">Uniformes escolares</label>
+                    <input type="checkbox" id="cat-sena" name="categorias" value="2">
+                    <label for="cat-sena">Línea SENA</label>
+
+                    <p>Tallas disponibles</p>
+                    <input type="checkbox" id="talla-6" name="tallas" value="1">
+                    <label for="talla-6">6</label>
+                    <input type="checkbox" id="talla-8" name="tallas" value="2">
+                    <label for="talla-8">8</label>
+                    <input type="checkbox" id="talla-s" name="tallas" value="3">
+                    <label for="talla-s">S</label>
+                    <input type="checkbox" id="talla-m" name="tallas" value="4">
+                    <label for="talla-m">M</label>
+
+                    <p>Estado</p>
+                    <input type="radio" id="activo" name="estado" value="1" checked>
+                    <label for="activo">Activo</label>
+
+                    <input type="radio" id="inactivo" name="estado" value="0">
+                    <label for="inactivo">Inactivo</label>
+                    <p class="nota">Cada producto debe pertenecer al menos a una categoría.</p>
+                    <button type="submit">Ingresar</button>
+                    <button type="reset">Borrar</button>
+                    <a class="boton" href="../index.html">Regresar</a>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

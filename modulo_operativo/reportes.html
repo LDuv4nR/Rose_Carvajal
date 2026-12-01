@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Reportes</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a href="PANEL_ADMINISTRATIVO.html">Categorías</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="tallas.html">Tallas</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a href="gastos.html">Gastos</a></li>
+                <li><a class="activo" href="reportes.html">Reportes</a></li>
+                <li><a href="graficos.html">Gráficos</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+    <main>
+        <div class="encabezado">
+            <div>
+                <p>Administración</p>
+                <h1>Reportes</h1>
+            </div>
+        </div>
+
+        <div class="contenido">
+            <section class="listado">
+                <h2>Saldos por cobrar</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Venta</th>
+                            <th>Fecha</th>
+                            <th>Total</th>
+                            <th>Pagado</th>
+                            <th>Saldo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1024</td>
+                            <td>02/11/2026</td>
+                            <td>$170.000</td>
+                            <td>$100.000</td>
+                            <td>$70.000</td>
+                        </tr>
+                        <tr>
+                            <td>1031</td>
+                            <td>08/11/2026</td>
+                            <td>$85.000</td>
+                            <td>$40.000</td>
+                            <td>$45.000</td>
+                        </tr>
+                        <tr>
+                            <td>1040</td>
+                            <td>14/11/2026</td>
+                            <td>$230.000</td>
+                            <td>$150.000</td>
+                            <td>$80.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="nota">Ejemplo: reporte de saldos por cobrar. El saldo es lo que falta por pagar de cada venta.</p>
+            </section>
+
+            <section class="formulario">
+                <h2>Generar reporte</h2>
+                <form>
+                    <label for="Tipo">Tipo de reporte *</label>
+                    <select id="Tipo" required>
+                        <option value="">Selecciona un reporte</option>
+                        <option>Ventas</option>
+                        <option>Pagos y abonos</option>
+                        <option>Pedidos</option>
+                        <option>Gastos</option>
+                        <option>Saldos por cobrar</option>
+                    </select>
+
+                    <label for="Desde">Desde *</label>
+                    <input type="date" id="Desde" required>
+
+                    <label for="Hasta">Hasta *</label>
+                    <input type="date" id="Hasta" required>
+                    <p class="nota">Los reportes usan los datos de ventas, pagos, pedidos y gastos.</p>
+                    <button type="submit">Generar</button>
+                    <button type="reset">Borrar</button>
+                    <a class="boton" href="../index.html">Regresar</a>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

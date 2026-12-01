@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Gastos</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a href="PANEL_ADMINISTRATIVO.html">Categorías</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="tallas.html">Tallas</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a class="activo" href="gastos.html">Gastos</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="graficos.html">Gráficos</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+    <main>
+        <div class="encabezado">
+            <div>
+                <p>Administración</p>
+                <h1>Gastos</h1>
+            </div>
+            <button>+ Nuevo Gasto</button>
+        </div>
+
+        <div class="contenido">
+            <section class="listado">
+                <label for="Buscar">Buscar Gasto</label>
+                <input type="text" id="Buscar" placeholder="Busca un gasto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Concepto</th>
+                            <th>Valor</th>
+                            <th>Método</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>03/11/2026</td>
+                            <td>Arriendo</td>
+                            <td>$900.000</td>
+                            <td>Transferencia</td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Eliminar</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>10/11/2026</td>
+                            <td>Servicios</td>
+                            <td>$180.000</td>
+                            <td>Efectivo</td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Eliminar</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>15/11/2026</td>
+                            <td>Transporte</td>
+                            <td>$45.000</td>
+                            <td>Nequi</td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Eliminar</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="nota">Las compras de telas e insumos se registran en el módulo de compras, no aquí.</p>
+            </section>
+
+            <section class="formulario">
+                <h2>Nuevo gasto</h2>
+                <form>
+                    <label for="Concepto">Concepto *</label>
+                    <input type="text" id="Concepto" placeholder="Ej: Arriendo, servicios" maxlength="50" required>
+
+                    <label for="Descripcion">Descripción</label>
+                    <input type="text" id="Descripcion" placeholder="Detalle del gasto" maxlength="255">
+
+                    <label for="Valor">Valor (pesos) *</label>
+                    <input type="number" id="Valor" placeholder="Ej: 120000" min="0" required>
+
+                    <label for="Fecha">Fecha *</label>
+                    <input type="date" id="Fecha" required>
+
+                    <label for="Metodo">Método de pago *</label>
+                    <select id="Metodo" required>
+                        <option value="">Selecciona un método</option>
+                        <option>Efectivo</option>
+                        <option>Transferencia</option>
+                        <option>Nequi</option>
+                    </select>
+
+                    <label for="Soporte">Soporte (ruta o URL)</label>
+                    <input type="text" id="Soporte" placeholder="Ej: soportes/factura-luz.pdf" maxlength="255">
+                    <p class="nota">El gasto queda registrado a nombre del usuario de la sesión.</p>
+                    <button type="submit">Ingresar</button>
+                    <button type="reset">Borrar</button>
+                    <a class="boton" href="../index.html">Regresar</a>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

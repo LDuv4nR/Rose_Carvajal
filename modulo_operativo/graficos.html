@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Gráficos</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a href="PANEL_ADMINISTRATIVO.html">Categorías</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="tallas.html">Tallas</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a href="gastos.html">Gastos</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a class="activo" href="graficos.html">Gráficos</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+    <main>
+        <div class="encabezado">
+            <div>
+                <p>Administración</p>
+                <h1>Gráficos</h1>
+            </div>
+        </div>
+
+        <div class="contenido">
+            <section class="listado">
+                <h2>Ventas vs. gastos</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Mes</th>
+                            <th>Ventas</th>
+                            <th>Gastos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Septiembre</td>
+                            <td>$1.250.000</td>
+                            <td>$1.080.000</td>
+                        </tr>
+                        <tr>
+                            <td>Octubre</td>
+                            <td>$1.640.000</td>
+                            <td>$1.120.000</td>
+                        </tr>
+                        <tr>
+                            <td>Noviembre</td>
+                            <td>$1.980.000</td>
+                            <td>$1.125.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="nota">El gráfico se dibujará con JavaScript en la siguiente fase. Por ahora se muestran los datos que lo forman.</p>
+            </section>
+
+            <section class="formulario">
+                <h2>Generar gráfico</h2>
+                <form>
+                    <label for="Tipo">Tipo de gráfico *</label>
+                    <select id="Tipo" required>
+                        <option value="">Selecciona un gráfico</option>
+                        <option>Ventas por mes</option>
+                        <option>Gastos por mes</option>
+                        <option>Ventas vs. gastos</option>
+                    </select>
+
+                    <label for="Desde">Desde *</label>
+                    <input type="date" id="Desde" required>
+
+                    <label for="Hasta">Hasta *</label>
+                    <input type="date" id="Hasta" required>
+                    <p class="nota">Los gráficos usan los datos de ventas y gastos.</p>
+                    <button type="submit">Generar</button>
+                    <button type="reset">Borrar</button>
+                    <a class="boton" href="../index.html">Regresar</a>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Categorias</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a class="activo" href="PANEL_ADMINISTRATIVO.html">Categorías</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="tallas.html">Tallas</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a href="gastos.html">Gastos</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="graficos.html">Gráficos</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+    <main>
+        <div class="encabezado">
+            <div>
+                <p>Catálogo digital</p>
+                <h1>Categorías</h1>
+            </div>
+            <button>+ Nueva Categoría</button>
+        </div>
+
+        <div class="contenido">
+            <section class="listado">
+                <label for="Buscar">
+                    Buscar Categoría
+                </label>
+                <input type="text" id="Buscar" placeholder="Busca una categoría">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Productos</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Uniformes escolares</td>
+                            <td>3</td>
+                            <td><span class="estado activa">Activa</span></td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Inactivar</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Línea SENA</td>
+                            <td>3</td>
+                            <td><span class="estado activa">Activa</span></td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Inactivar</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Sudaderas deportivas</td>
+                            <td>0</td>
+                            <td><span class="estado inactiva">Inactiva</span></td>
+                            <td>
+                                <a href="#">Editar</a>
+                                <a href="#">Activar</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="nota" >No se puede inactivar una categoría que tenga productos activos.</p>
+            </section>
+
+            <section class="formulario">
+                <h2>Nueva categoría</h2>
+                <form>
+                    <label for="Nombre">Nombre *</label>
+                    <input type="text" id="Nombre" placeholder="Ej: Uniformes escolares" required>
+                    <p>Estado</p>
+                    <input type="radio" id="activa" name="estado" value="activa" checked>
+                    <label for="activa">Activa</label>
+
+                    <input type="radio" id="inactiva" name="estado" value="inactiva">
+                    <label for="inactiva">Inactiva</label>
+                    <p class="nota">No se permiten dos categorías con el mismo nombre.</p>
+                    <button type="submit">Guardar</button>
+                    <button type="reset">Cancelar</button>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>
