@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Administrador</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    
+    <div class="login">
+
+        <h2>Iniciar sesión</h2>
+
+        <form onsubmit="iniciarSesion(event)">
+
+            <input
+                type="email"
+                id="correo"
+                placeholder="Correo electrónico"
+                required
+            >
+
+            <button type="submit">Iniciar sesión</button>
+
+        </form>
+
+    </div>
+
+    <script>
+        function iniciarSesion(event) {
+            event.preventDefault();
+
+            let correo = document.getElementById("correo").value;
+
+            alert("Correo ingresado: " + correo);
+
+        }
+    </script>
+</body>
+</html>
