@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Pedido #101</title>
+    <link rel="stylesheet" href="/modulo_operativo/styles.css">
+</head>
+<body>
+
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a class="activo" href="productos.html">Productos</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a href="gastos.html">Gastos</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="graficos.html">Gráficos</a></li>
+                <li><a href="ventas.html">Pedidos</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+
+    <main>
+
+        <!-- pseudoencabezado del "detalles del pedido" -->
+        <div class="encabezado">
+            <div>
+                <p><a href="/modulo_operativo/pedidos.html">← Volver al listado</a></p>
+                    <h1>Detalle del Pedido #101</h1>
+            </div>
+            <span class="estado activa">En preparación</span>
+        </div>
+
+        <div class="contenido">
+      
+      <!-- informacion de los productos seleccionados -->
+            <div class="listado">
+                <h2>Productos del Pedido</h2>
+                <p class="subtitulo">Registrado el 02/12/2026 - 14:30</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Cantidad</th>
+                            <th>Valor Unitario</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>Camisas SENA azules claro</strong><br>
+                                <span class="nota">Talla M · Color azul claro</span>
+                            </td>
+                            <td>3</td>
+                            <td>$25.000</td>
+                            <td><strong>$75.000</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p class="titulo-grupo">Resumen de Pago</p>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td>Subtotal productos</td>
+                            <td>$75.000</td>
+                        </tr>
+                        <tr>
+                            <td>Costo de envío</td>
+                            <td>$0</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Valor Total</strong></td>
+                            <td><strong>$75.000</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+      <!-- informacion del cliente -->
+            <div class="formulario">
+                <h2>Información General</h2>
+                <p class="subtitulo">Datos de entrega y contacto</p>
+                <p class="titulo-grupo">Cliente</p>
+                <p>
+                    <strong>Laura Gómez</strong><br>
+                    <span class="nota">Tel: 310 456 7890</span><br>
+                    <span class="nota">laura.gomez@ejemplo.com</span>
+                </p>
+                <p class="titulo-grupo">Dirección de Entrega</p>
+                <p>
+                    <strong>Calle 85 # 14-20, Apto 301</strong><br>
+                    Bogotá, D.C.<br>
+                    <span class="nota">Nota: Dejar en portería si no responde.</span>
+                </p>
+                <p class="titulo-grupo">Método de Pago</p>
+                <p>
+                    Transferencia Nequi<br>
+                    <span class="nota">Estado: Confirmado</span>
+                </p>
+            </div>
+        </div>
+  </main>
+
+</body>
+</html>

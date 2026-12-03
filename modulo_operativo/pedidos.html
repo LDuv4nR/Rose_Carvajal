@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- espacio lateral (barra navegable) -->
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a class="activo" href="productos.html">Productos</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a href="gastos.html">Gastos</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="graficos.html">Gráficos</a></li>
+                <li><a href="ventas.html">Pedidos</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+
+    <!-- seccion principal -->
+    <main>  
+        <div class="encabezado">
+            <div>
+                <p>Administración</p>
+                <h1>Pedidos</h1>
+            </div>
+        </div>    
+        <div class = "contenido">
+
+            <section class="listado">
+                 <table>
+
+                    <tr class="fila-pedido">
+                        <td>
+                            <span class="dato-principal">Laura Gómez</span>
+                            <span class="dato-secundario"> 02/12/2026 - 14:30</span>
+                        </td>
+                        <td>
+                            <span class="dato-principal">3x Camisas SENA azules claro</span>
+                            <span class="dato-secundario"> Calle 85 # 14-20, Apto 301, Bogotá D.C</span>
+                        </td>
+                        <td>
+                            <span class="precio-total">Total: $75.000</span>
+                            <span class="dato-secundario">Unitario: $25.000</span>
+                        </td>
+                        <td>
+                            <div class="acciones">
+                                <a href="/modulo_operativo/detalles_ejemplo/detalles_1.html" class="btn btn-detalle">Ver detalle</a>
+                                <a href="editar-pedido.html" class="btn btn-editar">Modificar</a>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="fila-pedido">
+                        <td>
+                            <span class="dato-principal">Carlos Mendoza</span>
+                            <span class="dato-secundario"> 02/12/2026 - 16:15</span>
+                        </td>
+                        <td>
+                            <span class="dato-principal">1x falda escolar</span>
+                            <span class="dato-secundario"> direccion x</span>
+                        </td>
+                        <td>
+                            <span class="precio-total">Total: $180.000</span>
+                            <span class="dato-secundario">Unitario: $180.000</span>
+                        </td>
+                        <td>
+                            <div class="acciones">
+                                <a href="/modulo_operativo/detalles_ejemplo/detalles_2.html" class="btn btn-detalle">Ver detalle</a>
+                                <a href="editar-pedido.html" class="btn btn-editar">Modificar</a>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="fila-pedido">
+                        <td>
+                            <span class="dato-principal">Sofía Ramírez</span>
+                            <span class="dato-secundario"> 02/12/2026 - 18:05</span>
+                        </td>
+                        <td>
+                            <span class="dato-principal">2x blazzers sena</span>
+                            <span class="dato-secundario"> direccion x</span>
+                        </td>
+                        <td>
+                            <span class="precio-total">Total: $60.000</span>
+                            <span class="dato-secundario">Unitario: $30.000</span>
+                        </td>
+                        <td>
+                            <div class="acciones">
+                                <a href="/modulo_operativo/detalles_ejemplo/detalles_2.html" class="btn btn-detalle">Ver detalle</a>
+                                <a href="editar-pedido.html" class="btn btn-editar">Modificar</a>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+
+            <section class="formulario">
+                <h2>Nuevo Pedido</h2>
+                    <form id="formPedido">
+                        <label for="nombre-cliente">nombre del remitente</label>
+                        <input type="text" id="cliente" placeholder="Nombre del cliente"required>
+
+                        <label for="producto">nombre del producto</label>
+                        <input type="text" id="producto" placeholder="Producto" required>
+
+                        <label for="cantidad">cantidad de producto</label>
+                        <input type="number" id="cantidad" placeholder="Cantidad" min="1" required>
+                        <button type="submit">Registrar Pedido</button>
+                    </form>
+            </section>
+        </div>
+
+        
+    </main>
+</body>
+</html>

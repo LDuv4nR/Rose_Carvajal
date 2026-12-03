@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modificar Pedido #101</title>
+    <link rel="stylesheet" href="/modulo_operativo/styles.css">
+</head>
+<body>
+
+  <aside>
+    <h2>Panel Admin</h2>
+    <p class="subtitulo">Gestión comercial</p>
+
+    <p class="titulo-grupo">Operaciones</p>
+    <ul>
+      <li><a href="pedidos.html" class="activo">Pedidos</a></li>
+      <li><a href="#">Productos</a></li>
+      <li><a href="#">Clientes</a></li>
+    </ul>
+
+    <p class="titulo-grupo">Configuración</p>
+    <ul>
+      <li><a href="#">Reportes</a></li>
+      <li><a href="#">Ajustes</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <div class="encabezado">
+      <div>
+        <p><a href="pedidos.html">← Volver al listado</a></p>
+        <h1>Modificar Pedido #101</h1>
+      </div>
+      <span class="estado activa">En edición</span>
+    </div>
+
+    <form action="pedidos.html" method="get">
+      <div class="contenido">
+
+        <!-- Columna izquierda: Edición de productos y valores -->
+        <div class="listado">
+          <h2>Productos del Pedido</h2>
+          <p class="subtitulo">Ajusta las cantidades o selecciona otro artículo</p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Valor Unitario</th>
+                <th>Subtotal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <select name="producto_1">
+                    <option value="camiseta" selected>Camiseta Básica Algodón</option>
+                    <option value="zapatillas">Zapatillas Running Pro</option>
+                    <option value="gorra">Gorra Deportiva Clásica</option>
+                  </select>
+                </td>
+                <td>
+                  <input type="number" name="cantidad_1" value="3" min="1">
+                </td>
+                <td>
+                  <input type="number" name="valor_unitario_1" value="25000">
+                </td>
+                <td>
+                  <strong>$75.000</strong>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="titulo-grupo">Resumen y Totales</p>
+          <table>
+            <tbody>
+              <tr>
+                <td>Costo de envío</td>
+                <td>
+                  <input type="number" name="envio" value="0" min="0">
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Valor Total</strong></td>
+                <td><strong>$75.000</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Columna derecha: Edición de cliente, entrega y estado -->
+        <div class="formulario">
+          <h2>Datos del Pedido</h2>
+          <p class="subtitulo">Información de cliente y envío</p>
+
+          <p class="titulo-grupo">Estado del Pedido</p>
+          <select name="estado">
+            <option value="preparacion" selected>En preparación</option>
+            <option value="enviado">Enviado</option>
+            <option value="entregado">Entregado</option>
+            <option value="cancelado">Cancelado</option>
+          </select>
+
+          <p class="titulo-grupo">Cliente y Fecha</p>
+          <p class="nota">Nombre del cliente</p>
+          <input type="text" name="cliente" value="Laura Gómez">
+
+          <p class="nota">Teléfono de contacto</p>
+          <input type="text" name="telefono" value="310 456 7890">
+
+          <p class="nota">Fecha de registro</p>
+          <input type="date" name="fecha" value="2026-12-02">
+
+          <p class="titulo-grupo">Dirección de Entrega</p>
+          <input type="text" name="direccion" value="Calle 85 # 14-20, Apto 301, Bogotá">
+
+          <p class="nota">Observaciones de envío</p>
+          <input type="text" name="notas" value="Dejar en portería si no responde.">
+
+          <p class="titulo-grupo">Método de Pago</p>
+          <select name="metodo_pago">
+            <option value="nequi" selected>Transferencia Nequi</option>
+            <option value="daviplata">Daviplata</option>
+            <option value="tarjeta">Tarjeta de Crédito</option>
+            <option value="efectivo">Contra entrega</option>
+          </select>
+
+          <p class="titulo-grupo">Acciones</p>
+          <button type="submit">Guardar Cambios</button>
+          <button type="reset">Restablecer</button>
+        </div>
+
+      </div>
+    </form>
+  </main>
+
+</body>
+</html>
