@@ -1,18 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carrito de Compras · Rose Carvajal Confecciones</title>
+  <title>Carrito · Rose Carvajal Confecciones</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Encabezado con enlace para volver al inicio -->
+  <!-- ENCABEZADO -->
   <header class="site-header">
     <div class="container nav-row">
       <a href="index.html" class="brand" title="Volver al inicio">
-        <img src="/modulo_catalogo/assets/img/rose-logo.png" alt="Rose Carvajal Confecciones">
+        <img src="/modulo_catalogo/assets/img/rose-logo.png"
+             alt="Rose Carvajal Confecciones">
       </a>
 
       <nav class="main-nav">
@@ -21,93 +23,120 @@
     </div>
   </header>
 
-  <main class="section cart-section">
+  <!-- FRANJA INFORMATIVA -->
+  <div class="cart-promo">
+    <span>✧</span> GRACIAS POR ELEGIR ROSE CARVAJAL CONFECCIONES
+  </div>
+
+  <main class="cart-page">
+
     <div class="container">
-      
-      <div class="section-heading">
-        <p class="eyebrow">Resumen de pedido</p>
-        <h2>Tu carrito de compras</h2>
-      </div>
 
-      <!-- Estructura de 2 columnas: Resumen a la izquierda, ítems a la derecha -->
-      <div class="cart-grid">
+      <!-- TÍTULO -->
+      <section class="cart-title">
+        <h1>Tu carrito</h1>
+        <p>2 productos</p>
+      </section>
 
-        <!-- COLUMNA DERECHA: Lista visual de ítems con imagen y botones -->
-        <div class="cart-items-list">
-          
-          <!-- Ítem 1 -->
-          <article class="cart-item">
-            <img src="img/producto-1.jpg" alt="Blusa artesanal en lino" class="cart-item-img">
-            
-            <div class="cart-item-info">
-              <h3>Blusa artesanal en lino</h3>
-              <p class="cart-unit-price">Precio unitario: <strong>$85.000</strong></p>
+      <!-- CONTENIDO -->
+      <div class="cart-layout">
+
+        <!-- COLUMNA DE PRODUCTOS -->
+        <section class="cart-main">
+
+          <div class="cart-delivery">
+            <strong>Entrega estimada · 4-6 días laborables</strong>
+            <span>Atención personalizada</span>
+          </div>
+
+          <!-- PRODUCTO 1 -->
+          <article class="cart-product">
+
+            <div class="cart-product-image">
+              <img src="/modulo_catalogo/assets/img/uniform-sena.jpg "
+                   alt="Blusa artesanal en lino">
             </div>
 
-            <div class="cart-item-controls">
-              <button type="button" class="circle-btn" aria-label="Disminuir cantidad" title="Disminuir">−</button>
-              <span class="cart-qty">2</span>
-              <button type="button" class="circle-btn" aria-label="Aumentar cantidad" title="Aumentar">+</button>
-              <button type="button" class="circle-btn circle-btn-remove" aria-label="Quitar ítem" title="Quitar">✕</button>
+            <div class="cart-product-description">
+              <h3>Uniforme SENA Area de la salud</h3>
+              <p>coleccion · uniformes SENA</p>
+              <span>Talla única</span>
+
+              <div class="cart-quantity">
+                <span>Cantidad:</span>
+                <button type="button" aria-label="Disminuir">−</button>
+                <strong>2</strong>
+                <button type="button" aria-label="Aumentar">+</button>
+              </div>
             </div>
+
+            <div class="cart-product-options">
+              <strong>$170.000</strong>
+              <a href="#">Editar</a>
+              <a href="#" class="cart-remove">Eliminar</a>
+            </div>
+
           </article>
 
-          <!-- Ítem 2 -->
-          <article class="cart-item">
-            <img src="img/producto-2.jpg" alt="Ajuste y entalle de vestido" class="cart-item-img">
-            
-            <div class="cart-item-info">
-              <h3>Ajuste y entalle de vestido</h3>
-              <p class="cart-unit-price">Precio unitario: <strong>$45.000</strong></p>
+          <!-- PRODUCTO 2 -->
+          <article class="cart-product">
+
+            <div class="cart-product-image">
+              <img src="/modulo_catalogo/assets/img/jeans.jpg"
+                   alt="Ajuste y entalle de vestido">
             </div>
 
-            <div class="cart-item-controls">
-              <button type="button" class="circle-btn" aria-label="Disminuir cantidad" title="Disminuir">−</button>
-              <span class="cart-qty">1</span>
-              <button type="button" class="circle-btn" aria-label="Aumentar cantidad" title="Aumentar">+</button>
-              <button type="button" class="circle-btn circle-btn-remove" aria-label="Quitar ítem" title="Quitar">✕</button>
+            <div class="cart-product-description">
+              <h3>Conjunto en Jean SENA</h3>
+              <p>coleccion · uniformes SENA</p>
+              <span>talla M</span>
+
+              <div class="cart-quantity">
+                <span>Cantidad:</span>
+                <button type="button" aria-label="Disminuir">−</button>
+                <strong>1</strong>
+                <button type="button" aria-label="Aumentar">+</button>
+              </div>
             </div>
+
+            <div class="cart-product-options">
+              <strong>$45.000</strong>
+              <a href="#">Editar</a>
+              <a href="#" class="cart-remove">Eliminar</a>
+            </div>
+
           </article>
+        </section>
 
-        </div>
-        
-        <!-- COLUMNA IZQUIERDA: Tabla de resumen con precios unitarios y total -->
-        <aside class="cart-summary-card">
-          <h3>Detalle de pago</h3>
+        <!-- COLUMNA RESUMEN -->
+        <aside class="cart-checkout">
 
-          <table class="summary-table">
-            <thead>
-              <tr>
-                <th>Prenda</th>
-                <th>Cant.</th>
-                <th>Unitario</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Blusa artesanal en lino</td>
-                <td>2</td>
-                <td>$85.000</td>
-              </tr>
-              <tr>
-                <td>Ajuste y entalle de vestido</td>
-                <td>1</td>
-                <td>$45.000</td>
-              </tr>
-            </tbody>
-            <tfoot>
-              <tr>
-                <td colspan="2">Total a pagar</td>
-                <td class="summary-total-value">$215.000</td>
-              </tr>
-            </tfoot>
-          </table>
+          <h2>Resumen del pedido</h2>
 
-          <button type="button" class="button button-primary btn-full">Proceder al pago</button>
-          <a href="index.html" class="button button-outline btn-full">Volver al inicio</a>
+          <div class="checkout-line">
+            <span>Subtotal</span>
+            <strong>$215.000</strong>
+          </div>
+
+          <div class="checkout-line">
+            <span>Envío</span>
+            <span class="shipping-status">Por confirmar</span>
+          </div>
+
+          <div class="checkout-total">
+            <strong>Total estimado</strong>
+            <strong>$215.000</strong>
+          </div>
+
+          <button type="button" class="checkout-button">
+            Proceder al pago →
+          </button>
+
         </aside>
+
       </div>
     </div>
+
   </main>
 
 </body>
