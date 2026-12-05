@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login Urser</title>
     <link rel=stylesheet href=css.css>
-    <link rel="" href="main.js">
+    <script src="main.js"></script>
 </head>
 <body>
     
@@ -14,7 +14,7 @@
 
         <h2>Iniciar sesión</h2>
 
-        <form onsubmit="alerta(event)">
+        <form onsubmit="iniciarSesion(); return false;">
 
             <input
                 type="email"
@@ -30,7 +30,7 @@
                 required
             >
 
-            <button type="submit"><a href="/modulo_operativo/productos.html">Iniciar sesión</a></button>
+            <button type="submit">Iniciar sesión</button>
 
         </form>
 

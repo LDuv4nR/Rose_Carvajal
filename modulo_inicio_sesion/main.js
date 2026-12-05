@@ -12,16 +12,19 @@ function iniciarSesion(){
     let contrasena = document.getElementById("contrasena").value;
 
     switch (`${correo}-${contrasena}`) {
-        case "admin-admin123" :
+        case "admin@12-admin123" :
             window.location.href = "/modulo_operativo/productos.html";
             break;
 
-        case "aux-aux123" :
+        case "aux@12-aux123" :
             window.location.href = "/modulo_operativo/productos.html";
             break;
 
-        case "cliente-cliente123" :
-            /*gestionar para acceso antes, despues y durante del pago*/ 
+        case "cliente@12-cliente123" :
+            window.location.href ="/modulo_catalogo/index.html";
             break; 
+        default:
+            alert("Correo o contraseña incorrectos");
+            break;
         }
 }
