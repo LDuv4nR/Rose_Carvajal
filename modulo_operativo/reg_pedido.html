@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo Pedido — Rose Carvajal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- espacio lateral (barra navegable) -->
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="productos.html">Productos</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a href="gastos.html">Gastos</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="graficos.html">Gráficos</a></li>
+                <li><a class="activo" href="/modulo_operativo/pedidos.html">Pedidos</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+
+    <main>
+        <div class="encabezado">
+            <div>
+                <p>Administración · Entrega mismo día en local</p>
+                <h1>Nuevo Pedido</h1>
+            </div>
+            <a href="/modulo_operativo/pedidos.html" class="boton-secundario">Volver a Pedidos</a>
+        </div>
+
+        <form id="formNuevoPedido" class="contenido">
+
+            <div class="columna-principal">
+
+                <section class="tarjeta meta-pedido">
+                    <div class="campo-meta">
+                        <span class="etiqueta-meta">N.º de pedido</span>
+                        <strong id="numPedido">#PED-004</strong>
+                    </div>
+                    <div class="campo-meta">
+                        <span class="etiqueta-meta">Fecha y hora</span>
+                        <strong id="fechaHora">08/12/2026 · 17:56</strong>
+                    </div>
+                    <div class="campo-meta">
+                        <span class="etiqueta-meta">Realizado por</span>
+                        <strong id="realizadoPor">Administrador (propietaria)</strong>
+                    </div>
+                </section>
+
+                <section class="tarjeta">
+                    <h2>seleccionar prendas</h2>
+
+                    <div class="filtros-grid">
+                        <div class="campo">
+                            <label for="buscarPrenda">Buscador rápido</label>
+                            <input type="text" id="buscarPrenda" placeholder="Ej. camisa, blazer, falda...">
+                        </div>
+
+                        <div class="campo">
+                            <label for="filtroInstitucion">Institución</label>
+                            <select id="filtroInstitucion">
+                                <option value="">Todas</option>
+                                <option value="SENA">SENA</option>
+                                <option value="Colegio Distrital">Colegio Distrital</option>
+                                <option value="Particular">Particular</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="filtroTalla">Talla</label>
+                            <select id="filtroTalla">
+                                <option value="">Todas</option>
+                                <option value="XS">XS</option>
+                                <option value="S">S</option>
+                                <option value="M">M</option>
+                                <option value="L">L</option>
+                                <option value="XL">XL</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="filtroColor">Color</label>
+                            <select id="filtroColor">
+                                <option value="">Todos</option>
+                                <option value="Azul claro">Azul claro</option>
+                                <option value="Azul oscuro">Azul oscuro</option>
+                                <option value="Blanco">Blanco</option>
+                                <option value="Gris">Gris</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="lista-opciones" role="listbox" aria-label="Prendas disponibles">
+                        <div class="opcion-prenda">
+                            <div>
+                                <span class="dato-principal">Camisa SENA</span>
+                                <span class="dato-secundario">Institución: SENA · Talla: M · Color: Azul claro</span>
+                            </div>
+                            <div class="opcion-derecha">
+                                <span class="precio-item">$25.000</span>
+                                <input type="number" class="cant-rapida" min="1" value="1" aria-label="Cantidad de Camisa SENA talla M">
+                                <button type="button" class="btn-agregar">Agregar</button>
+                            </div>
+                        </div>
+
+                        <div class="opcion-prenda">
+                            <div>
+                                <span class="dato-principal">Blazer SENA</span>
+                                <span class="dato-secundario">Institución: SENA · Talla: L · Color: Azul oscuro</span>
+                            </div>
+                            <div class="opcion-derecha">
+                                <span class="precio-item">$30.000</span>
+                                <input type="number" class="cant-rapida" min="1" value="1" aria-label="Cantidad de Blazer SENA talla L">
+                                <button type="button" class="btn-agregar">Agregar</button>
+                            </div>
+                        </div>
+
+                        <div class="opcion-prenda">
+                            <div>
+                                <span class="dato-principal">Falda escolar</span>
+                                <span class="dato-secundario">Institución: Colegio Distrital · Talla: S · Color: Gris</span>
+                            </div>
+                            <div class="opcion-derecha">
+                                <span class="precio-item">$180.000</span>
+                                <input type="number" class="cant-rapida" min="1" value="1" aria-label="Cantidad de Falda escolar talla S">
+                                <button type="button" class="btn-agregar">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="tarjeta">
+                    <h2>Ítems del pedido</h2>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Prenda</th>
+                                <th>Cant.</th>
+                                <th>Unitario</th>
+                                <th>Subtotal</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="detalleItems">
+                            <tr>
+                                <td>
+                                    <span class="dato-principal">Camisa SENA (Talla M · Azul claro)</span>
+                                    <span class="dato-secundario">SENA</span>
+                                </td>
+                                <td>2</td>
+                                <td>$25.000</td>
+                                <td><strong>$50.000</strong></td>
+                                <td><button type="button" class="btn-quitar">Quitar</button></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span class="dato-principal">Blazer SENA (Talla L · Azul oscuro)</span>
+                                    <span class="dato-secundario">SENA</span>
+                                </td>
+                                <td>1</td>
+                                <td>$30.000</td>
+                                <td><strong>$30.000</strong></td>
+                                <td><button type="button" class="btn-quitar">Quitar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+
+            <aside class="panel-cierre">
+                <h2>Cierre en local</h2>
+                <p class="nota">Pedido, pago y entrega en el mismo día.</p>
+
+                <div class="campo">
+                    <label for="cliente">Nombre del cliente</label>
+                    <input type="text" id="cliente" name="cliente" placeholder="Ej. Laura Gómez" required>
+                </div>
+
+                <div class="campo">
+                    <label for="medioPago">Medio de pago</label>
+                    <select id="medioPago" name="medioPago" required>
+                        <option value="" selected disabled>Selecciona un medio</option>
+                        <option value="Efectivo">Efectivo</option>
+                        <option value="Transferencia">Transferencia</option>
+                        <option value="Nequi / Daviplata">Nequi / Daviplata</option>
+                        <option value="Tarjeta">Tarjeta</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="montoRecibido">Monto recibido</label>
+                    <input type="number" id="montoRecibido" name="montoRecibido" min="0" step="100" placeholder="0" required>
+                </div>
+
+                <div class="resumen-caja">
+                    <div class="fila-resumen total-destacado">
+                        <span>Total a pagar</span>
+                        <strong id="totalPedido">$80.000</strong>
+                    </div>
+                    <div class="fila-resumen">
+                        <span>Cambio / Devuelta</span>
+                        <span id="cambioPedido">$0</span>
+                    </div>
+                </div>
+
+                <div class="acciones-cierre">
+                    <button type="submit" class="boton-pedido">Registrar Pedido</button>
+                    <button type="reset" class="btn-limpiar">Limpiar</button>
+                </div>
+            </aside>
+
+        </form>
+    </main>
+
+</body>
+</html>
