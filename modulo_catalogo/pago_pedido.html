@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrega y Pago — Rose Carvajal Confecciones</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="cart-promo">
+    <span>✦</span>
+    <span>GRACIAS POR ELEGIR ROSE CARVAJAL CONFECCIONES</span>
+  </div>
+
+  <main class="cart-page">
+    <div class="container">
+
+      <div class="cart-title">
+        <h1>Entrega y pago</h1>
+      </div>
+
+      <form id="formPagoPedido" class="cart-layout">
+
+        <!-- Columna izquierda: Modalidad de entrega y gestión de pago -->
+        <div class="checkout-forms">
+
+          <!-- Modalidad de entrega -->
+          <section class="checkout-block">
+            <h2>Modalidad de entrega</h2>
+
+            <div class="delivery-options">
+              <label class="delivery-choice">
+                <input type="radio" name="modalidadEntrega" value="domicilio" checked>
+                <div>
+                  <strong>Domicilio</strong>
+                  <span>Envío a la dirección indicada</span>
+                </div>
+              </label>
+
+              <label class="delivery-choice">
+                <input type="radio" name="modalidadEntrega" value="local">
+                <div>
+                  <strong>Recoger en local</strong>
+                  <span>Entrega directa en el taller</span>
+                </div>
+              </label>
+            </div>
+
+            <div class="checkout-row-2">
+              <div class="checkout-field">
+                <label for="nombreRecibe">Nombre de quien recibe</label>
+                <input type="text" id="nombreRecibe" name="nombreRecibe" placeholder="Nombre completo de quien recibe" required>
+              </div>
+
+              <div class="checkout-field">
+                <label for="telefonoRecibe">Teléfono de contacto</label>
+                <input type="tel" id="telefonoRecibe" name="telefonoRecibe" placeholder="Ej. 300 123 4567" required>
+              </div>
+            </div>
+
+            <div id="camposDomicilio">
+              <div class="checkout-field">
+                <label for="direccionEntrega">Dirección de entrega</label>
+                <input type="text" id="direccionEntrega" name="direccionEntrega" placeholder="Ej. Calle 85 # 14-20, Apto 301" required>
+              </div>
+
+              <div class="checkout-field">
+                <label for="descripcionEntrega">Descripción de entrega / puntos de referencia</label>
+                <textarea id="descripcionEntrega" name="descripcionEntrega" rows="3" placeholder="Ej. Portería, fachada blanca frente al parque, piso o indicaciones para quien entrega..."></textarea>
+              </div>
+            </div>
+          </section>
+
+          <!-- Registro de pago -->
+          <section class="checkout-block">
+            <h2>Registro de pago</h2>
+
+            <div class="checkout-row-2">
+              <div class="checkout-field">
+                <label for="metodoPago">Método de pago</label>
+                <select id="metodoPago" name="metodoPago" required>
+                  <option value="" selected disabled>Selecciona un método</option>
+                  <option value="Efectivo">Efectivo</option>
+                  <option value="Nequi / Daviplata">Nequi / Daviplata/ Bre-B</option>
+                </select>
+              </div>
+
+              <div class="checkout-field">
+                <label for="montoRecibido">Monto recibido</label>
+                <input type="number" id="montoRecibido" name="montoRecibido" min="0" step="100" placeholder="0" required>
+              </div>
+            </div>
+          </section>
+
+          <a href="carrito.html" class="cart-back">← Volver al carrito</a>
+        </div>
+
+        <!-- Columna derecha: Resumen y montos -->
+        <aside class="cart-checkout">
+          <h2>Resumen del pedido</h2>
+
+          <div class="checkout-line">
+            <span>Subtotal</span>
+            <strong>$215.000</strong>
+          </div>
+
+          <div class="checkout-line">
+            <span>Modalidad</span>
+            <span class="shipping-status" id="resumenModalidad">Domicilio</span>
+          </div>
+
+          <div class="checkout-line">
+            <span>Monto recibido</span>
+            <strong id="resumenMontoRecibido">$0</strong>
+          </div>
+
+          <div class="checkout-line checkout-return-line">
+            <span>Monto a devolver</span>
+            <strong id="resumenMontoDevolver">$0</strong>
+          </div>
+
+          <div class="checkout-total">
+            <strong>Total</strong>
+            <strong id="totalPedido">$215.000</strong>
+          </div>
+
+          <button type="submit" class="checkout-button">Confirmar pedido</button>
+
+          <div class="checkout-security">
+            <span>✓</span>
+            <span>Revisa los datos de recepción y pago antes de confirmar</span>
+          </div>
+        </aside>
+
+      </form>
+    </div>
+  </main>
+
+</body>
+</html>

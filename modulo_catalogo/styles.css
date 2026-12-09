@@ -595,3 +595,128 @@ h1 em { color: var(--terracotta); }
   text-align: center;
 }
 
+/* ==========================================
+   ENTREGA Y PAGO (VISTA CLIENTE)
+========================================== */
+
+.checkout-block {
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.checkout-block h2 {
+  margin: 0 0 6px;
+  color: var(--brown);
+  font-family: var(--serif);
+  font-size: 22px;
+}
+
+.checkout-note {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.delivery-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.delivery-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  cursor: pointer;
+  transition: border-color .18s ease, background .18s ease;
+}
+
+.delivery-choice:hover {
+  border-color: var(--terracotta);
+  background: #fffaf5;
+}
+
+.delivery-choice input[type="radio"] {
+  margin-top: 3px;
+  accent-color: var(--terracotta);
+}
+
+.delivery-choice strong {
+  display: block;
+  color: var(--brown);
+  font-size: 14px;
+}
+
+.delivery-choice span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.checkout-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.checkout-field {
+  margin-bottom: 18px;
+}
+
+.checkout-field label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--brown);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.checkout-field input,
+.checkout-field select,
+.checkout-field textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #e6d9cf;
+  background: var(--white);
+  color: #26221f;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.45;
+  transition: border-color .18s ease;
+}
+
+.checkout-field textarea {
+  resize: vertical;
+  min-height: 84px;
+}
+
+.checkout-field input:focus,
+.checkout-field select:focus,
+.checkout-field textarea:focus {
+  outline: none;
+  border-color: var(--terracotta);
+}
+
+.checkout-return-line {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.checkout-return-line strong {
+  color: var(--green);
+  font-size: 16px;
+}
+
+@media (max-width: 700px) {
+  .delivery-options,
+  .checkout-row-2 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
