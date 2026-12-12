@@ -17,7 +17,7 @@ function iniciarSesion(){
             break;
 
         case "aux@12-aux123" :
-            window.location.href = "/modulo_operativo/productos.html";
+            window.location.href = "/modulo_operativo/categorias.html";
             break;
 
         case "cliente@12-cliente123" :
