@@ -50,6 +50,7 @@ aside{
     color: var(--brown);
     padding-top: 40px;
     background-color: var(--beige);
+    flex-shrink: 0; 
 }
 .encabezado{
 display: flex;
