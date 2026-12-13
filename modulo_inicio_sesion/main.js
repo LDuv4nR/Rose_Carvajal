@@ -13,7 +13,7 @@ function iniciarSesion(){
 
     switch (`${correo}-${contrasena}`) {
         case "admin@12-admin123" :
-            window.location.href = "/modulo_operativo/productos.html";
+            window.location.href = "/modulo_operativo/categorias.html";
             break;
 
         case "aux@12-aux123" :
