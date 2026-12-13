@@ -37,47 +37,44 @@
                 <p>Administración</p>
                 <h1>Reportes</h1>
             </div>
-            <button><a  href="/modulo_catalogo/index.html">← Volver a página principal</a></button>
+            <a class="boton" href="/modulo_catalogo/index.html">← Volver a página principal</a>
+
         </div>
 
         <div class="contenido">
             <section class="listado">
-                <h2>Saldos por cobrar</h2>
+                <h2>Ventas</h2>
                 <table>
                     <thead>
                         <tr>
                             <th>Venta</th>
                             <th>Fecha</th>
+                            <th>Cliente</th>
                             <th>Total</th>
-                            <th>Pagado</th>
-                            <th>Saldo</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td>1024</td>
                             <td>02/11/2026</td>
-                            <td>$170.000</td>
+                            <td>María García</td>
                             <td>$100.000</td>
-                            <td>$70.000</td>
                         </tr>
                         <tr>
                             <td>1031</td>
                             <td>08/11/2026</td>
+                            <td>Carlos Rodríguez</td>
                             <td>$85.000</td>
-                            <td>$40.000</td>
-                            <td>$45.000</td>
                         </tr>
                         <tr>
                             <td>1040</td>
                             <td>14/11/2026</td>
+                            <td>Ana Martínez</td>
                             <td>$230.000</td>
-                            <td>$150.000</td>
-                            <td>$80.000</td>
                         </tr>
                     </tbody>
                 </table>
-                <p class="nota">Ejemplo: reporte de saldos por cobrar. El saldo es lo que falta por pagar de cada venta.</p>
+                <p class="nota">Ejemplo: reporte de ventas. Muestra la información de todas las ventas realizadas.</p>
             </section>
 
             <section class="formulario">
@@ -87,10 +84,8 @@
                     <select id="Tipo" required>
                         <option value="">Selecciona un reporte</option>
                         <option>Ventas</option>
-                        <option>Pagos y abonos</option>
                         <option>Pedidos</option>
                         <option>Gastos</option>
-                        <option>Saldos por cobrar</option>
                     </select>
 
                     <label for="Desde">Desde *</label>
@@ -98,10 +93,17 @@
 
                     <label for="Hasta">Hasta *</label>
                     <input type="date" id="Hasta" required>
-                    <p class="nota">Los reportes usan los datos de ventas, pagos, pedidos y gastos.</p>
-                    <button type="submit">Generar</button>
-                    <button type="reset">Borrar</button>
-                    <a class="boton" href="../index.html">Regresar</a>
+                    <p class="nota">Los reportes usan los datos de ventas, pedidos y gastos.</p>
+                    <div class="grupo-botones">
+                        <button type="submit">Generar</button>
+                        <button type="reset">Borrar</button>
+                    </div>
+
+                    <p class="nota">Descargar reporte</p>
+                    <div class="grupo-botones">
+                        <button type="button" class="boton-secundario">Exportar a Excel</button>
+                        <button type="button" class="boton-secundario">Exportar a PDF</button>
+                    </div>
                 </form>
             </section>
         </div>

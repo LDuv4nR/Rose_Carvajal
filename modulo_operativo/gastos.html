@@ -37,7 +37,8 @@
                 <p>Administración</p>
                 <h1>Gastos</h1>
             </div>
-            <button><a  href="/modulo_catalogo/index.html">← Volver a página principal</a></button>
+            <a class="boton" href="/modulo_catalogo/index.html">← Volver a página principal</a>
+
         </div>
 
         <div class="contenido">
@@ -51,6 +52,7 @@
                             <th>Concepto</th>
                             <th>Valor</th>
                             <th>Método</th>
+                            <th>Registrado por</th>
                             <th>Acciones</th>
                         </tr>
                     </thead>
@@ -60,9 +62,9 @@
                             <td>Arriendo</td>
                             <td>$900.000</td>
                             <td>Transferencia</td>
+                            <td>Rose Carvajal</td>
                             <td>
                                 <a href="#">Editar</a>
-                                <a href="#">Eliminar</a>
                             </td>
                         </tr>
                         <tr>
@@ -70,9 +72,9 @@
                             <td>Servicios</td>
                             <td>$180.000</td>
                             <td>Efectivo</td>
+                            <td>Rose Carvajal</td>
                             <td>
                                 <a href="#">Editar</a>
-                                <a href="#">Eliminar</a>
                             </td>
                         </tr>
                         <tr>
@@ -80,14 +82,14 @@
                             <td>Transporte</td>
                             <td>$45.000</td>
                             <td>Nequi</td>
+                            <td>Rose Carvajal</td>
                             <td>
                                 <a href="#">Editar</a>
-                                <a href="#">Eliminar</a>
                             </td>
                         </tr>
                     </tbody>
                 </table>
-                <p class="nota">Las compras de telas e insumos se registran en el módulo de compras, no aquí.</p>
+                <p class="nota">Las compras de telas e insumos no se registran en este sistema.</p>
             </section>
 
             <section class="formulario">
@@ -100,7 +102,7 @@
                     <input type="text" id="Descripcion" placeholder="Detalle del gasto" maxlength="255">
 
                     <label for="Valor">Valor (pesos) *</label>
-                    <input type="number" id="Valor" placeholder="Ej: 120000" min="0" required>
+                    <input type="number" id="Valor" placeholder="Ej: 120000" min="1" required>
 
                     <label for="Fecha">Fecha *</label>
                     <input type="date" id="Fecha" required>
@@ -118,7 +120,7 @@
                     <p class="nota">El gasto queda registrado a nombre del usuario de la sesión.</p>
                     <button type="submit">Ingresar</button>
                     <button type="reset">Borrar</button>
-                    <a class="boton" href="../index.html">Regresar</a>
+                    
                 </form>
             </section>
         </div>

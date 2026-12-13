@@ -419,3 +419,13 @@ input.cant-rapida {
     background-color: var(--beige);
     color: var(--brown);
 }
+
+.grupo-botones {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.grupo-botones button {
+    flex: 1;
+}
