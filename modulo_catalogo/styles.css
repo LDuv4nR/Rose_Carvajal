@@ -595,9 +595,9 @@ h1 em { color: var(--terracotta); }
   text-align: center;
 }
 
-/* ==========================================
-   ENTREGA Y PAGO (VISTA CLIENTE)
-========================================== */
+/* 
+   entrega y pago
+ */
 
 .checkout-block {
   padding-bottom: 28px;
@@ -717,6 +717,57 @@ h1 em { color: var(--terracotta); }
   .checkout-row-2 {
     grid-template-columns: 1fr;
     gap: 12px;
+  }
+}
+/* 
+   mensaje de pago
+ */
+
+.order-confirmation-card {
+  max-width: 680px;
+  margin: 24px auto 0;
+  padding: 40px 36px;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  background: var(--white);
+  box-shadow: 0 8px 20px #3a27150b;
+  text-align: center;
+}
+
+.order-confirmation-card h1 {
+  margin: 0 auto 16px;
+  max-width: 580px;
+  font-size: clamp(30px, 3.6vw, 44px);
+  color: var(--brown);
+}
+
+.confirmation-lead {
+  max-width: 540px;
+  margin: 0 auto 24px;
+  color: #5d4d45;
+  font-size: 16px;
+}
+
+.confirmation-notice {
+  padding: 16px 20px;
+  margin-bottom: 28px;
+  border-radius: 12px;
+  border: 1px solid #f1d4c8;
+  background: var(--dusty-rose);
+  color: var(--deep-red);
+  font-size: 14px;
+}
+
+.confirmation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+@media (max-width: 700px) {
+  .order-confirmation-card {
+    padding: 28px 20px;
   }
 }
 
