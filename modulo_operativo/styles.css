@@ -430,3 +430,41 @@ input.cant-rapida {
 .grupo-botones button {
     flex: 1;
 }
+
+
+/* modulo de ventas */
+
+.barra-busqueda-ventas {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 14px;
+    padding: 16px;
+    margin-bottom: 20px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background-color: var(--cream);
+}
+
+.campo-busqueda,
+.campo-filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.barra-busqueda-ventas label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--brown);
+}
+
+.estado-pago {
+    display: inline-block;
+    background-color: #e6f2ec;
+    color: var(--green);
+    margin-bottom: 4px;
+}
+
+.fila-venta:hover {
+    background-color: var(--cream);
+}

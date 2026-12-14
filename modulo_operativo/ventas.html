@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventas — Rose Carvajal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- espacio lateral (barra navegable) -->
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+
+            <ul>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="productos.html">Productos</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+
+            <ul>
+                <li><a href="gastos.html">Gastos</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="graficos.html">Gráficos</a></li>
+                <li><a href="/modulo_operativo/pedidos.html">Pedidos</a></li>
+                <li><a class="activo" href="/modulo_operativo/ventas.html">Ventas</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+
+    <!-- seccion principal -->
+    <main>
+        <div class="encabezado">
+            <div>
+                <p>Administración</p>
+                <h1>Ventas</h1>
+            </div>
+            <a href="#funcionalidad-con-codigo" class="boton">Generar reporte mensual</a>
+        </div>
+
+        <div class="contenido">
+
+            <section class="listado">
+                <!-- Buscador y filtros en la parte superior de la tabla -->
+                <div class="barra-busqueda-ventas">
+                    <div class="campo-busqueda">
+                        <label for="buscadorVentas">Buscar venta</label>
+                        <input
+                            type="text"
+                            id="buscadorVentas"
+                            placeholder="Buscar por código (#VTA-001), cliente, prenda o fecha..."
+                        >
+                    </div>
+
+                    <div class="campo-filtro">
+                        <label for="filtroPagoVenta">Medio de pago</label>
+                        <select id="filtroPagoVenta">
+                            <option value="">Todos</option>
+                            <option value="Efectivo">Efectivo</option>
+                            <option value="Transferencia">Transferencia</option>
+                            <option value="Nequi / Daviplata">Nequi / Daviplata</option>
+                            <option value="Tarjeta">Tarjeta</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-filtro">
+                        <label for="filtroFechaVenta">Fecha</label>
+                        <input type="date" id="filtroFechaVenta">
+                    </div>
+                </div>
+
+                <!-- Tabla de ventas -->
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Venta / Fecha</th>
+                            <th>Cliente</th>
+                            <th>Productos</th>
+                            <th>Pago</th>
+                            <th>Total</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="fila-venta">
+                            <td>
+                                <span class="dato-principal">#VTA-001</span>
+                                <span class="dato-secundario">02/12/2026 - 14:30</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">Laura Gómez</span>
+                                <span class="dato-secundario">Entrega en local</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">3x Camisas SENA azul claro</span>
+                                <span class="dato-secundario">Talla M · SENA</span>
+                            </td>
+                            <td>
+                                <span class="estado estado-pago">Efectivo</span>
+                                <span class="dato-secundario">Recibido: $80.000 · Devuelta: $5.000</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">$75.000</span>
+                                <span class="dato-secundario">Unitario: $25.000</span>
+                            </td>
+                            <td>
+                                <div class="acciones">
+                                    <a href="/modulo_operativo/detalles_venta/venta_001.html" class="btn-detalle">Ver detalle</a>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="fila-venta">
+                            <td>
+                                <span class="dato-principal">#VTA-002</span>
+                                <span class="dato-secundario">02/12/2026 - 16:15</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">Carlos Mendoza</span>
+                                <span class="dato-secundario">Domicilio · Calle 85 # 14-20</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">1x Falda escolar</span>
+                                <span class="dato-secundario">Talla S · Colegio Distrital</span>
+                            </td>
+                            <td>
+                                <span class="estado estado-pago">Transferencia</span>
+                                <span class="dato-secundario">Pago exacto</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">$180.000</span>
+                                <span class="dato-secundario">Unitario: $180.000</span>
+                            </td>
+                            <td>
+                                <div class="acciones">
+                                    <a href="/modulo_operativo/detalles_venta/venta_002.html" class="btn-detalle">Ver detalle</a>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="fila-venta">
+                            <td>
+                                <span class="dato-principal">#VTA-003</span>
+                                <span class="dato-secundario">02/12/2026 - 18:05</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">Sofía Ramírez</span>
+                                <span class="dato-secundario">Entrega en local</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">2x Blazers SENA</span>
+                                <span class="dato-secundario">Talla L · SENA</span>
+                            </td>
+                            <td>
+                                <span class="estado estado-pago">Nequi / Daviplata</span>
+                                <span class="dato-secundario">Pago exacto</span>
+                            </td>
+                            <td>
+                                <span class="dato-principal">$60.000</span>
+                                <span class="dato-secundario">Unitario: $30.000</span>
+                            </td>
+                            <td>
+                                <div class="acciones">
+                                    <a href="/modulo_operativo/detalles_venta/venta_003.html" class="btn-detalle">Ver detalle</a>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
