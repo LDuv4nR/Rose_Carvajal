@@ -70,3 +70,187 @@ body {
     height: 10px;
     }
 
+/*diseño del apartado de registro*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+    
+body {
+    background: linear-gradient(135deg, #f5f0e8, #fbf8f2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.label { 
+    margin-bottom: 0.05px; 
+    font-size: 20px; 
+    position: left; 
+    margin-left: 0px; 
+}
+
+.login {
+    background: #ad382d;
+    padding: 40px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    text-align: center;
+}
+     
+.login h2 {
+    margin-bottom: 25px;
+    color: #fff;
+}
+    
+.login input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.login button {
+    width: 100%;
+    padding: 12px;
+    background: #862d28;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.login button:hover {
+    background: #7e1a11;
+}
+
+.login a {
+    display: block;
+    margin-top: 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;    
+}
+
+.contenedor {
+    text-align: center;
+}
+
+.imagen {
+    position: initial;
+    width: 30px;
+    height: 10px;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 80%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #0004;
+    z-index: 1000;
+    width: 300px;
+    height: 300px;
+}
+
+div div form button.siguiente {
+    width: 310px; 
+    height: 30px; 
+    font-size: 16px; 
+    margin-bottom: 15px; 
+    cursor: pointer;
+}
+
+div button.OpenPopup {
+    width: 310px; 
+    height: 30px; 
+    margin-bottom: 15px; 
+    cursor: pointer;
+}
+
+.popup button.botonT {
+    height: 20px; 
+    width: 80px; 
+    margin-bottom: 50px; 
+    position: fixed; 
+    z-index: 99999;
+}
+
+.popup2 {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 80%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #0004;
+    z-index: 1000;
+    width: 500px;
+    height: 300px;
+}
+
+.popup3 {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 80%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #0004;
+    z-index: 1000;
+    width: 500px;
+    height: 300px;
+}
+
+div ol.persona1 {
+    position: relative; 
+    left: 115px; 
+    bottom: 80px; 
+    justify-content: right;
+    font-size: 11px;
+}
+
+div ol.persona2 {
+    position: relative; 
+    left: 100px; 
+    bottom: 60px; 
+    justify-content: right;
+    font-size: 11px;
+}
+
+div ol.persona3 {
+    position: relative; 
+    left: 100px; 
+    bottom: 40px; 
+    justify-content: right;
+    font-size: 11px;
+}   
+
+div ol.persona4 {
+    position: relative; 
+    left: 120px; 
+    bottom: 20px; 
+    justify-content: right;
+    font-size: 11px;
+}
+

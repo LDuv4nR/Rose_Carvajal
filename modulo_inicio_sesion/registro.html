@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - RoseCarvajal Confecciones</title>
+    <link rel="stylesheet" href="/modulo_inicio_sesion/css.css">
+</head>
+<body>
+    <div style="text-align: center;">
+
+        <h1>Registrate para empezar a realizar pedidos</h1>
+
+        <br>
+
+        <div style="align-items: center; justify-content: center;">
+
+            <label for="correo">Dirección de email</label>
+
+            <br>
+
+            <form onsubmit="Registro(event)">
+                <input
+                    type="email"
+                    id="correo"
+                    placeholder="Nombre@dominio.com"
+                    style="width: 310px; height: 30px; font-size: 16px; margin-bottom: 15px;"
+                    required
+                >
+
+                <br>
+
+                <button type="submit" id="siguiente" class="siguiente">
+                    siguiente
+                </button>
+            </form>
+
+        </div>
+
+        <br>
+
+        <p>o</p>
+
+        <br>
+
+        <button type="button" onclick="abrirPopup('miPopup')" class="OpenPopup">
+            <img src="/modulo_inicio_sesion/img/muesca-movil.svg" width="15" height="15" alt="Teléfono">
+            Registrarme con un numero de teléfono
+        </button>
+
+        <br>
+
+        <div id="miPopup" class="popup">
+            <h3>Ingrese un numero de telefono para registrarse</h3>
+
+            <br>
+
+            <form onsubmit="Numerotelefonico(event)">
+                <label for="Telefono">Número de telefono</label>
+
+                <br><br>
+
+                <input
+                    type="tel"
+                    id="Telefono"
+                    placeholder="Ingrese su número telefonico"
+                    maxlength="10"
+                    pattern="[0-9]{10}"
+                    oninput="this.value=this.value.replace(/[^0-9]/g, '')"
+                    style="width: 200px; height: 30px; font-size: 16px; margin-bottom: 15px;"
+                    required
+                >
+
+                <br>
+
+                <button
+                    id="registrotelefono"
+                    type="submit"
+                    style="width: 200px; height: 30px; margin-bottom: 10%;"
+                >
+                    Registrar
+                </button>
+            </form>
+
+            <button type="button" onclick="cerrarPopup('miPopup')" class="botonT">Salir</button>
+        </div>
+
+        <button type="button" onclick="abrirPopup('miPopup2')" class="OpenPopup">
+            <img src="/modulo_inicio_sesion/img/google-logo.jpg" width="15" height="15" alt="Google">
+            Registrarte con Google
+        </button>
+
+        <br>
+
+        <div id="miPopup2" class="popup2">
+            <header style="display: flex; align-items: center; gap: 10px;">
+                <img src="/modulo_inicio_sesion/img/google-logo.jpg" style="width: 15px; height: 15px;" alt="Logo Google">
+                <p>Acceder con Google</p>
+            </header>
+
+            <hr>
+
+            <br>
+
+            <div style="display: flex; flex-direction: column;">
+                <img
+                    src="/modulo_inicio_sesion/img/RoseCarvajal-logo.png"
+                    alt="Logo de la empresa"
+                    style="width: 80px; height: 40px;"
+                >
+
+                <br>
+
+                <h3 style="text-align: left;">Elige una cuenta</h3>
+
+                <p style="font-size: small; position: absolute; left: 10px; bottom: 140px;">Ir a <a href="/modulo_catalogo/index.html">RoseCarvajal Confecciones</a></p>
+
+                <ol class="persona1">Administrador<br>admin@RoseCarvajal.com</ol>
+
+                <ol class="persona2">Auxiliar<br>auxiliar@RoseCarvajal.com</ol>
+
+                <ol class="persona3">Usuario<br>Gatotactico29@Gmail.com</ol>
+
+                <ol class="persona4">Usar otra cuenta</ol>
+            </div>
+
+            <br>
+
+            <button type="button" onclick="cerrarPopup('miPopup2')" class="botonT">Salir</button>
+        </div>
+
+        <button type="button" onclick="abrirPopup('miPopup3')" class="OpenPopup">
+            <img src="/modulo_inicio_sesion/img/apple.svg" width="15" height="15" alt="Apple">
+            Regístrate con Apple
+        </button>
+
+        <br>
+
+        <div id="miPopup3" class="popup3">
+            <header style="display: flex; flex-direction: column; align-items: flex-start; font-family: -apple-system;">
+                <img src="/modulo_inicio_sesion/img/apple.svg" style="width: 15px; height: 15px;" alt="Logo Apple">
+                <p><b>Cuenta de Apple</b></p>
+            </header>
+
+            <hr>
+
+            <br>
+
+            <img src="/modulo_inicio_sesion/img/RoseCarvajal-logo.png" style="height: 70px; width: 70px;" alt="Logo RoseCarvajal">
+
+            <p style="font-size: 10px;">Usa tu cuenta de Apple para iniciar sesión en RoseCarvajal.</p>
+
+            <br>
+
+            <form onsubmit="Appleregistro(event)">
+                <input
+                    type="text"
+                    id="Apples"
+                    placeholder="Correo o numero telefonico"
+                    style="width: 150px; height: 30px; font-size: 10px; margin-bottom: 15px;"
+                    required
+                >
+
+                <br>
+
+                <button
+                    style="font-size: 10px;"
+                    id="Appple"
+                    type="submit"
+                >
+                    Continuar
+                </button>
+            </form>
+
+            <button type="button" class="boton2" style="font-size: 10px;">Iniciar sesión con el Iphone</button>
+
+            <br><br>
+
+            <button type="button" onclick="cerrarPopup('miPopup3')" class="botonT">Salir</button>
+        </div>
+
+        <p>¿Ya tienes cuenta?</p>
+        <a href="/modulo_inicio_sesion/login.html" style="color: black;">Iniciar sesión</a>
+
+    </div>
+
+    <script src="/modulo_inicio_sesion/main.js"></script>
+    <script src="/modulo_inicio_sesion/js.js"></script>
+</body>
+</html>
