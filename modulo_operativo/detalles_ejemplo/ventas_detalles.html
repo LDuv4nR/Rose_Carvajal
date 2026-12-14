@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Venta #VTA-001 — Rose Carvajal</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <aside>
+        <h2>Rose Carvajal</h2>
+        <p class="subtitulo">Panel Administrativo</p>
+        <nav>
+            <p class="titulo-grupo">Catálogo</p>
+            <ul>
+                <li><a href="../categorias.html">Categorías</a></li>
+                <li><a href="../productos.html">Productos</a></li>
+            </ul>
+
+            <p class="titulo-grupo">Administración</p>
+            <ul>
+                <li><a href="../gastos.html">Gastos</a></li>
+                <li><a href="../reportes.html">Reportes</a></li>
+                <li><a href="../graficos.html">Gráficos</a></li>
+                <li><a href="/modulo_operativo/pedidos.html">Pedidos</a></li>
+                <li><a class="activo" href="/modulo_operativo/ventas.html">Ventas</a></li>
+            </ul>
+        </nav>
+        <p>Sesión: Administrador (propietaria)</p>
+    </aside>
+
+    <main>
+        <div class="encabezado">
+            <div>
+                <p>Administración · Detalle de venta</p>
+                <h1>Venta #VTA-001</h1>
+            </div>
+            <a href="/modulo_operativo/ventas.html" class="boton-secundario">← Volver a Ventas</a>
+        </div>
+
+        <div class="contenido">
+            <div class="columna-principal">
+
+                <section class="tarjeta meta-pedido">
+                    <div class="campo-meta">
+                        <span class="etiqueta-meta">Fecha y hora</span>
+                        <strong>02/12/2026 · 14:30</strong>
+                    </div>
+                    <div class="campo-meta">
+                        <span class="etiqueta-meta">Cliente</span>
+                        <strong>Laura Gómez</strong>
+                    </div>
+                    <div class="campo-meta">
+                        <span class="etiqueta-meta">Modalidad</span>
+                        <strong>Entrega en local</strong>
+                    </div>
+                    <div class="campo-meta">
+                        <span class="etiqueta-meta">Registrada por</span>
+                        <strong>Administrador (propietaria)</strong>
+                    </div>
+                </section>
+
+                <section class="tarjeta">
+                    <h2>Productos vendidos</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Prenda</th>
+                                <th>Detalle</th>
+                                <th>Cant.</th>
+                                <th>Unitario</th>
+                                <th>Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="dato-principal">Camisa SENA</span></td>
+                                <td><span class="dato-secundario">Talla M · Azul claro · SENA</span></td>
+                                <td>3</td>
+                                <td>$25.000</td>
+                                <td><strong>$75.000</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+            </div>
+
+            <aside class="panel-cierre">
+                <h2>Resumen de pago</h2>
+                <p class="nota">Soporte de caja de la operación.</p>
+
+                <div class="resumen-caja">
+                    <div class="fila-resumen">
+                        <span>Medio de pago</span>
+                        <strong>Efectivo</strong>
+                    </div>
+                    <div class="fila-resumen">
+                        <span>Monto recibido</span>
+                        <strong>$80.000</strong>
+                    </div>
+                    <div class="fila-resumen">
+                        <span>Monto devuelto</span>
+                        <strong>$5.000</strong>
+                    </div>
+                    <div class="fila-resumen total-destacado">
+                        <span>Total venta</span>
+                        <strong>$75.000</strong>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+</body>
+</html>
